@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Ruff
+.ruff_cache/
+
+# Environment variables
+.env
+
+# Generated data
+silver/
+gold/
+
+# Mac
+.DS_Store
