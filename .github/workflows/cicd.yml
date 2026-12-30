@@ -37,5 +37,5 @@ jobs:
         env:
           IMAGE: ${{ steps.ecr.outputs.registry }}/yt-etl:${{ github.sha }}
         run: |
-          docker build -t "$IMAGE" .
+          docker build --provenance=false -t "$IMAGE" .
           docker push "$IMAGE"
